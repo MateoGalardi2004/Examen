@@ -1,0 +1,136 @@
+/* Importation d'une police plus moderne et "Sport/Tech" */
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap');
+
+:root {
+    --primary: #000000; /* Le noir pur de Nike */
+    --accent: #3b82f6;  /* Un bleu électrique pour les actions */
+    --bg: #ffffff;
+    --text-main: #111111;
+    --text-muted: #757575;
+    --border: #e5e5e5;
+    --card-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    --card-hover: 0 10px 30px rgba(0,0,0,0.12);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body { 
+    font-family: 'Archivo', sans-serif; 
+    background-color: var(--bg); 
+    color: var(--text-main); 
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* --- NAVIGATION --- */
+nav { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    padding: 25px 4%; 
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-logo { 
+    font-size: 1.6rem; 
+    font-weight: 900; 
+    letter-spacing: -1px;
+    color: var(--primary); 
+    text-decoration: none; 
+    text-transform: uppercase;
+}
+
+.nav-links { display: flex; gap: 30px; align-items: center; }
+.nav-links a { 
+    text-decoration: none; 
+    color: var(--text-main); 
+    font-weight: 600; 
+    font-size: 0.95rem;
+    transition: 0.2s;
+}
+.nav-links a:hover { color: var(--text-muted); }
+
+/* --- BUTTONS --- */
+.btn { 
+    padding: 12px 24px; 
+    border-radius: 50px; /* Boutons très arrondis comme Nike */
+    font-weight: 600; 
+    border: none; 
+    cursor: pointer; 
+    transition: transform 0.2s, background 0.2s;
+    font-size: 0.9rem;
+    display: inline-block;
+    text-align: center;
+    text-decoration: none;
+}
+
+.btn-primary { background: var(--primary); color: white; }
+.btn-primary:hover { transform: scale(1.05); background: #333; }
+
+.btn-secondary { background: #f5f5f5; color: var(--primary); }
+.btn-secondary:hover { background: #e5e5e5; }
+
+.btn-danger { background: #fee2e2; color: #ef4444; }
+
+/* --- MAIN LAYOUT --- */
+main { max-width: 1400px; margin: 0 auto; padding: 60px 4%; }
+
+h1 { 
+    font-size: 4rem; 
+    font-weight: 900; 
+    text-transform: uppercase; 
+    letter-spacing: -2px; 
+    line-height: 0.9;
+    margin-bottom: 20px;
+}
+
+/* --- CARDS --- */
+.card { 
+    background: white; 
+    border: 1px solid var(--border); 
+    border-radius: 0px; /* Look minimaliste, angles droits ou très peu arrondis */
+    padding: 30px; 
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: var(--card-shadow);
+}
+
+.card:hover { 
+    box-shadow: var(--card-hover);
+    transform: translateY(-5px);
+}
+
+/* --- BADGES --- */
+.badge { 
+    padding: 6px 14px; 
+    font-size: 0.7rem; 
+    font-weight: 800; 
+    text-transform: uppercase; 
+    border-radius: 4px;
+    letter-spacing: 0.5px;
+}
+
+.p-high { background: #ff0000; color: white; }
+.p-medium { background: #000; color: white; }
+.p-low { background: #eee; color: #555; }
+
+/* --- FORMS --- */
+input[type="text"], input[type="password"], input[type="email"], select, textarea {
+    width: 100%;
+    padding: 16px;
+    border: 1px solid var(--border);
+    background: #f9f9f9;
+    font-family: inherit;
+    font-size: 1rem;
+    margin-bottom: 20px;
+    transition: border 0.3s;
+}
+
+input:focus { border-color: var(--primary); outline: none; background: white; }
+
+/* --- TABLES --- */
+table { width: 100%; border-collapse: collapse; }
+th { text-align: left; padding: 20px; font-size: 0.8rem; text-transform: uppercase; color: var(--text-muted); border-bottom: 2px solid var(--primary); }
+td { padding: 20px; border-bottom: 1px solid var(--border); }
